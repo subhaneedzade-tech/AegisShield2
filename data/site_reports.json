@@ -1,0 +1,16 @@
+[
+  {
+    "domain": "kapital-bank-tesdiq.xyz",
+    "complaints": 34,
+    "trusted": false,
+    "note": "Saxta bank səhifəsi — SMS OTP və kart CVV məlumatlarını oğurlamaq üçün istifadə olunur.",
+    "updatedAt": "2026-11-28T07:00:00.000Z"
+  },
+  {
+    "domain": "azerpost-gomruk.top",
+    "complaints": 21,
+    "trusted": false,
+    "note": "Saxta gömrük ödənişi və zərərli .apk yükləmə tələsi.",
+    "updatedAt": "2026-11-28T05:30:00.000Z"
+  }
+]

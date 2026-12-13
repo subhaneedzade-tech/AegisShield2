@@ -1,0 +1,38 @@
+{
+  "enabled": true,
+  "events": [
+    {
+      "id": "net-1",
+      "appName": "Kargo-İzləmə.apk",
+      "domain": "kapita1bank-tesdiq.xyz",
+      "url": "https://kapita1bank-tesdiq.xyz/otp",
+      "status": "Bloklandı",
+      "category": "Phishing",
+      "riskScore": 94,
+      "reason": "Oxşadılmış bank domeni (kapitalbank.az təqlidi) arxa plan bağlantısında bloklandı.",
+      "timestamp": "2026-12-12T02:45:00.000Z"
+    },
+    {
+      "id": "net-2",
+      "appName": "Pulsuz-Booster",
+      "domain": "track-otp-gate.top",
+      "url": "https://track-otp-gate.top/collect",
+      "status": "Bloklandı",
+      "category": "Malware / C2",
+      "riskScore": 91,
+      "reason": "Şübhəli .top domeni və OTP toplama komanda serveri əlaməti bloklandı.",
+      "timestamp": "2026-12-12T02:10:00.000Z"
+    },
+    {
+      "id": "net-3",
+      "appName": "Birbank",
+      "domain": "birbank.az",
+      "url": "https://birbank.az",
+      "status": "İcazə Verildi",
+      "category": "Etibarlı",
+      "riskScore": 4,
+      "reason": "Təsdiqlənmiş rəsmi bank domeni.",
+      "timestamp": "2026-12-12T01:55:00.000Z"
+    }
+  ]
+}

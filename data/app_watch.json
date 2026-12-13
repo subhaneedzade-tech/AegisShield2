@@ -1,0 +1,145 @@
+[
+  {
+    "id": "app-kargo",
+    "appName": "Kargo İzləmə",
+    "packageName": "az.kargo.izleme",
+    "baseline": {
+      "versionName": "1.2.0",
+      "signerSha256": "4A:81:C3:9D:12:F0:7E:B4",
+      "permissions": [
+        "INTERNET",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "components": [
+        "MainActivity",
+        "ParcelTrackingService"
+      ],
+      "capturedAt": "2026-12-01T10:00:00.000Z"
+    },
+    "current": {
+      "versionName": "1.3.0",
+      "signerSha256": "4A:81:C3:9D:12:F0:7E:B4",
+      "permissions": [
+        "INTERNET",
+        "ACCESS_FINE_LOCATION",
+        "READ_SMS",
+        "BIND_ACCESSIBILITY_SERVICE"
+      ],
+      "components": [
+        "MainActivity",
+        "ParcelTrackingService",
+        "SmsOtpForwardReceiver",
+        "OverlayAccessibilityService"
+      ],
+      "capturedAt": "2026-12-12T01:20:00.000Z"
+    },
+    "riskLevel": "Yüksək Risk",
+    "riskScore": 92,
+    "diff": {
+      "addedPermissions": [
+        "READ_SMS",
+        "BIND_ACCESSIBILITY_SERVICE"
+      ],
+      "addedSensitivePermissions": [
+        "READ_SMS",
+        "BIND_ACCESSIBILITY_SERVICE"
+      ],
+      "removedPermissions": [],
+      "certificateChanged": false,
+      "addedRiskyComponents": [
+        "SmsOtpForwardReceiver",
+        "OverlayAccessibilityService"
+      ],
+      "summaryAlert": "Bu tətbiqin əvvəlki versiyası ilə müqayisədə yeni həssas icazə aşkarlandı (READ_SMS, BIND_ACCESSIBILITY_SERVICE)."
+    },
+    "lastCheckedAt": "2026-12-12T01:20:00.000Z"
+  },
+  {
+    "id": "app-notes",
+    "appName": "Sürətli Qeydlər",
+    "packageName": "com.fastnotes.tool",
+    "baseline": {
+      "versionName": "2.0.4",
+      "signerSha256": "7C:19:55:AB:34:E2:01:8F",
+      "permissions": [
+        "INTERNET"
+      ],
+      "components": [
+        "NotesActivity"
+      ],
+      "capturedAt": "2026-11-20T09:00:00.000Z"
+    },
+    "current": {
+      "versionName": "2.1.0",
+      "signerSha256": "E9:04:FF:11:82:CA:99:3D",
+      "permissions": [
+        "INTERNET",
+        "REQUEST_INSTALL_PACKAGES"
+      ],
+      "components": [
+        "NotesActivity",
+        "SilentApkInstallerService"
+      ],
+      "capturedAt": "2026-12-11T18:40:00.000Z"
+    },
+    "riskLevel": "Yüksək Risk",
+    "riskScore": 95,
+    "diff": {
+      "addedPermissions": [
+        "REQUEST_INSTALL_PACKAGES"
+      ],
+      "addedSensitivePermissions": [
+        "REQUEST_INSTALL_PACKAGES"
+      ],
+      "removedPermissions": [],
+      "certificateChanged": true,
+      "addedRiskyComponents": [
+        "SilentApkInstallerService"
+      ],
+      "summaryAlert": "Sertifikat imzası dəyişib və bu tətbiqin əvvəlki versiyası ilə müqayisədə yeni həssas icazə aşkarlandı!"
+    },
+    "lastCheckedAt": "2026-12-11T18:40:00.000Z"
+  },
+  {
+    "id": "app-birbank",
+    "appName": "Birbank",
+    "packageName": "az.kapitalbank.birbank",
+    "baseline": {
+      "versionName": "5.8.0",
+      "signerSha256": "9B:77:21:0E:5C:4A:D8:12",
+      "permissions": [
+        "INTERNET",
+        "CAMERA"
+      ],
+      "components": [
+        "AuthActivity",
+        "QrScannerActivity"
+      ],
+      "capturedAt": "2026-11-15T12:00:00.000Z"
+    },
+    "current": {
+      "versionName": "5.8.2",
+      "signerSha256": "9B:77:21:0E:5C:4A:D8:12",
+      "permissions": [
+        "INTERNET",
+        "CAMERA"
+      ],
+      "components": [
+        "AuthActivity",
+        "QrScannerActivity"
+      ],
+      "capturedAt": "2026-12-10T14:30:00.000Z"
+    },
+    "riskLevel": "Təhlükəsiz",
+    "riskScore": 6,
+    "diff": {
+      "addedPermissions": [],
+      "addedSensitivePermissions": [],
+      "removedPermissions": [],
+      "certificateChanged": false,
+      "addedRiskyComponents": [],
+      "summaryAlert": "Əvvəlki versiya ilə müqayisədə yeni təhlükəli icazə və ya imza dəyişikliyi yoxdur."
+    },
+    "lastCheckedAt": "2026-12-10T14:30:00.000Z"
+  }
+]

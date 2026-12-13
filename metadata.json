@@ -1,0 +1,6 @@
+{
+  "name": "SəsQalxan",
+  "description": "Telefon zənglərində səs tonu, tərəddüd, psixoloji təzyiq və zəng edən nömrə riskini analiz edən mobil kiber-müdafiə tətbiqi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
